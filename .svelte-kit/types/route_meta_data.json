@@ -1,0 +1,9 @@
+{
+	"/": [],
+	"/api/calendar": [
+		"src/routes/api/calendar/+server.js"
+	],
+	"/projects/[slug]": [
+		"src/routes/projects/[slug]/+page.js"
+	]
+}
